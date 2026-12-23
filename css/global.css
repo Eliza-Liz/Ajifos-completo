@@ -1,0 +1,50 @@
+@font-face {
+    font-family: "Playfair-Display-Bold";
+    src: url(../fontes/PlayfairDisplay-Bold.ttf)
+    format(truetype);
+    font-weight: 700;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Inter";
+    src: url(../fontes/Inter_18pt-Regular.ttf)
+    format(truetype);
+    font-weight: 400;
+    font-display: swap;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+:root{
+
+    /* Cores barra*/
+    --cor-barra-jogos: #8fd8e8;
+    --cor-barra-series: #a8e6a3;
+    --cor-barra-filmes: #e8837c;
+    --cor-barra-livros: #e0b3f0;
+    --cor-barra-anime: #f2c14e;
+
+    --cor-fundo-anime: #f4f1e6;
+    --cor-fundo-filmes: #ffd8d6;
+    --cor-fundo-jogos: #d0e7ec;
+    --cor-fundo-series: #DDFFB0;
+    --cor-fundo-livros: #E1A8FF;
+
+    --cor-verde-padrao: #12312b;
+    --cor-vermelho-categoria: #9E3456;
+    --cor-verde-claro: #4a6b62;
+    --cor-branco: #ffffff;
+    
+    --cor-secao-anime: #f7e6c4;
+    --cor-secao-filmes: #f5aaa5;
+    --cor-secao-jogos: ;
+    --cor-secao-series: ;
+    --cor-secao-livros: ;
+    
+    --cor-borda-anime: #c98f2c;
+    
+}
