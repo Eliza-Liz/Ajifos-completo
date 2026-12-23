@@ -1,0 +1,45 @@
+body{
+    background-color: var(--cor-fundo-anime);
+}
+
+.menu-botao{
+    background-color: var(--cor-verde-padrao);
+    color: var(--cor-branco);
+}
+
+header a{
+    background-color: var(--cor-verde-padrao);
+    color: var(--cor-branco);
+}
+
+.border-header{
+    background-color: var(--cor-barra-anime);
+    color: var(--cor-verde-padrao);
+}
+
+header button{
+    background-color: var(--cor-verde-padrao);
+    color: var(--cor-branco);
+}
+
+nav{
+    background-color: var(--cor-barra-anime);
+    color: var(--cor-verde-padrao);
+}
+
+nav div{
+    background-color: var(--cor-fundo-anime);
+    border: var(--cor-borda-anime) 2px solid;
+}
+
+.menu-lateral a{
+    color: var(--cor-verde-padrao);
+    border: var(--cor-verde-padrao) 2px solid;
+}
+
+.menu-paginas a{
+    color: var(--cor-verde-padrao);
+    background-color: var(--cor-fundo-anime);
+    border: var(--cor-borda-anime) 2px solid;
+}
+

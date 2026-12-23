@@ -1,0 +1,137 @@
+.menu-botao {
+  margin-left: 10px;
+  width: 75px;
+  height: 30px;
+  line-height: 30px;
+  border-radius: 4px;
+  z-index: 1001;
+  text-align: center;
+}
+
+input[type="checkbox"] {
+  display: none;
+}
+
+header {
+  padding-top: 10px;
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h2 {
+  font-size: 20px;
+  margin-top: 3px;
+}
+
+.botao-enter {
+  font-size: 13px;
+  display: block;
+  width: 50px;
+  height: 20px;
+  line-height: 20px;
+  text-align: center;
+  border: var(--cor-verde-padrao) 2px solid;
+  border-radius: 16px;
+  text-decoration: none;
+}
+
+.border-header {
+  font-size: 14px;
+  border-radius: 16px;
+  text-align: center;
+  width: 70px;
+  height: 20px;
+  border: var(--cor-verde-padrao) 2px solid;
+  line-height: 20px;
+}
+
+header button {
+  font-size: 12px;
+  width: 100px;
+  height: 24px;
+  margin-right: 10px;
+  border: var(--cor-verde-padrao) 2px solid;
+  border-radius: 16px;
+}
+
+nav {
+  display: none;
+}
+
+input[type="checkbox"]:checked ~ nav {
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 250px;
+  height: 100vh;
+  text-decoration: none;
+}
+
+nav h2 {
+  margin-left: 120px;
+  margin-top: 10px;
+}
+
+nav p {
+  margin-left: 95px;
+  font-size: 13px;
+  border: var(--cor-verde-padrao) 2px solid;
+  width: 125px;
+  text-align: center;
+  border-radius: 36px;
+}
+
+nav div {
+  border-radius: 15px;
+  width: 200px;
+  height: 140px;
+  margin: 10px 0px 0px 25px;
+}
+
+nav div h3 {
+  font-size: 12px;
+  text-align: left;
+  margin: 5px 0px 0px 25px;
+}
+
+.menu-lateral {
+  list-style: none;
+  display: inline-flex;
+  flex-wrap: wrap;
+  margin: 0px 0 0 10px;
+}
+
+.menu-lateral a {
+  text-decoration: none;
+  font-size: 12px;
+  text-align: center;
+  display: inline-block;
+  width: 75px;
+  height: 20px;
+  line-height: 20px;
+  border-radius: 36px;
+  margin: 10px 0 0 10px;
+}
+
+.menu-paginas{
+  list-style: none;
+  display: inline-flex;
+  flex-wrap: wrap;
+  margin: 10px 0px 0px 20px;
+}
+
+.menu-paginas a{
+  font-size: 15px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  width: 200px;
+  height: 30px;
+  line-height: 30px;
+  border-radius: 5px;
+  margin: 15px 0px 0px 5px;
+}

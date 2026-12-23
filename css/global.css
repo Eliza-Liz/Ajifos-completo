@@ -48,3 +48,35 @@
     --cor-borda-anime: #c98f2c;
     
 }
+
+.animes{
+    background-color: var(--cor-barra-anime);
+}
+
+.filmes{
+    background-color: var(--cor-barra-filmes);
+}
+
+.series{
+    background-color: var(--cor-barra-series);
+}
+
+.livros{
+    background-color: var(--cor-barra-livros);
+}
+
+.jogos{
+    background-color: var(--cor-barra-jogos);
+}
+
+.simbolo::before{
+  content: "✦";
+  display: inline-block;
+  margin-right: 4px;
+  color: var(--cor-verde-padrao);
+}
+
+#pagina-atual{
+    background-color: var(--cor-branco);
+    border: var(--cor-verde-padrao) 2px solid;
+}
